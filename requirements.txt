@@ -37,7 +37,7 @@ pypdf>=6.21.4,<7
 # 5,861 chunks, 5,861 unique ids, first chunk byte-for-byte the same. So this
 # buys legible output and not better text -- worth saying, because the warning
 # implies otherwise. 1.2MB in the image, which never reads a PDF.
-fonttools>=4.68.0
+fonttools>=4.69.1
 python-dotenv>=1.2.4
 # No [grpc] extra. It was removed from pinecone -- 10.2.0 declares only
 # "docs" -- so asking for it pinned this project to 7.x, the newest release
