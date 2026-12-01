@@ -68,5 +68,5 @@ langchain-huggingface>=1.2.3,<2
 # Bounded for the same reason: its splitter decides the chunk boundaries
 # directly, which is one step closer to the ids than pypdf is.
 langchain-text-splitters>=1.1.3,<2
-gunicorn>=21.0
+gunicorn>=27.0.1
 -e .
