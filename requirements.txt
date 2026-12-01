@@ -26,7 +26,7 @@ pydantic>=2.14.2,<3
 # 6.21.4 produces 5,861, so some ids change and the vectors under the old ones
 # stay behind -- which is the duplicate problem this project is still trying to
 # clear.
-pypdf>=6.21.4,<7
+pypdf>=7.2.0,<8
 # pypdf warns 3,878 times while reading the book without this -- 6.3MB of font
 # dictionaries on stderr, burying the two lines store_index.py actually prints.
 # It is the dependency the warning names, and installing it removes the
